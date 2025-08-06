@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <title>Calculator</title>
+        <!--CSS-->
+        <link rel="stylesheet" type="text/css" href="style.css">
+        <link rel="icon" href="logo.svg" type="image/svg+xml">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <!--Google Fonts-->
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    </head>
+    <body>
+        <div style="display: flex; align-items: center; justify-content: space-between; max-width: 320px; margin: 2rem auto 0 auto;">
+            <h1>Calculator</h1>
+            <button class="toggle-dark" id="toggle-dark" aria-label="Toggle dark mode">🌙</button>
+        </div>
+        <div class="calculator" role="region" aria-label="Calculator">
+            <div id="result">
+                <div id="history">
+                    <p id="history-value"></p>
+                </div>
+                <div id="output">
+                    <p id="output-value"></p>
+                </div>
+            </div>
+            <div id="keyboard">
+                <button class="operator" id="clear" data-value="C">C</button>
+                <button class="operator" id="backspace" data-value="CE">⌫</button>
+                <button class="operator" data-value="%">%</button>
+                <button class="operator" data-value="/">/</button>
+                <button class="number" data-value="7">7</button>
+                <button class="number" data-value="8">8</button>
+                <button class="number" data-value="9">9</button>
+                <button class="operator" data-value="*">&times;</button>
+                <button class="number" data-value="4">4</button>
+                <button class="number" data-value="5">5</button>
+                <button class="number" data-value="6">6</button>
+                <button class="operator" data-value="-">-</button>
+                <button class="number" data-value="1">1</button>
+                <button class="number" data-value="2">2</button>
+                <button class="number" data-value="3">3</button>
+                <button class="operator" data-value="+">+</button>
+                <button class="number" data-value="00">00</button>
+                <button class="number" data-value="0">0</button>
+                <button class="number" data-value=".">.</button>
+                <button class="operator" id="equals" data-value="=">=</button>
+            </div>
+        </div>
+        <br>
+        <script type="text/javascript" src="app.js"></script>
+    </body>
+</html>
