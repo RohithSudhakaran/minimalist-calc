@@ -1,18 +1,24 @@
-# Calculator
+# 🧮 Modern Calculator
 
-A Standard Calculator Web App made with HTML5, CSS and JavaScript. Open index.html to test it out!
+A sleek, responsive web calculator for all your quick math needs.
 
-## ✨ New Design (2024)
-- Modernized UI with vibrant colors and gradients
-- New calculator logo and favicon (SVG)
-- Responsive and mobile-friendly
+---
 
-![Screenshot](screenshot.png)
+## 🚀 Features
 
-- Start with index.html
-- Languages used
-  - HTML5
-  - CSS
-  - JavaScript
+- ✨ **Beautiful UI** — Minimal, modern, and easy to use
+- 🌗 **Light & Dark Mode** — Instantly switch themes
+- ➕ **All Basic Operations** — Add, subtract, multiply, divide, percent, and decimals
+- ⌫ **Backspace & Clear** — Edit your input with ease
+- ⚡ **Fast & Responsive** — Works on any device
 
+---
 
+## 🛠️ Usage
+
+1. **Open** `index.html` in your browser.
+2. **Calculate** anything you want!
+
+---
+
+> Made with ❤️ by RohithSudhakaran
